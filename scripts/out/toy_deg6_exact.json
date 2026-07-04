@@ -1,0 +1,23 @@
+{
+  "exhaustive": {
+    "params": {
+      "p": 7,
+      "n": 4,
+      "t": 2,
+      "R": 3
+    },
+    "total_inputs": 2401,
+    "unique_outputs": 17,
+    "many_to_one": true,
+    "collision_pairs_found": 2384,
+    "kernel_from_zero_wt_le2": 1,
+    "diff_hist_from_zero": {
+      "in1_out0": 1,
+      "in1_out2": 3,
+      "in2_out2": 6
+    }
+  },
+  "symbolic_degree": {
+    "note": "see wh3_deg6_consolidation C section"
+  }
+}

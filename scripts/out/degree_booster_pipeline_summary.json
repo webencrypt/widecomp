@@ -1,0 +1,48 @@
+{
+  "design": "4 full WH-WISP rounds + cheap degree finalizer G (replaces 5th round)",
+  "lambda_target": 128,
+  "scalar_bench": {
+    "machine_note": "i7-class, gcc -O3, N=64",
+    "WH_R5_us": 1.077,
+    "WH_R4_us": 0.866,
+    "WH4_booster_A_us": 1.043,
+    "WH4_booster_B_us": 0.994,
+    "WH4_booster_C_us": 1.84,
+    "finalizer_only_A_us": 0.173,
+    "finalizer_only_B_us": 0.124,
+    "finalizer_only_C_us": 0.996,
+    "one_WH_round_us_approx": 0.2
+  },
+  "security_summary": {
+    "zero_sum_degree": {
+      "WH_R5": {"degree": 243, "pass": true},
+      "WH_R4": {"degree": 81, "pass": false},
+      "WH4_A_x5": {"degree": 405, "pass": true},
+      "WH4_B_Feistel": {"degree": 729, "pass": true},
+      "WH4_C_lowrank": {"degree": 243, "pass": true}
+    },
+    "macaulay_bits_R_eff4": 1402,
+    "macaulay_bits_R5": 1754,
+    "diff_proxy_bits": {"R5": 1200, "R4_and_boosters": 960},
+    "note_macaulay": "Booster schemes inherit R=4 Macaulay/CICO — weaker than R=5 on Gröbner toy model"
+  },
+  "claim_framing": {
+    "recommended": "hash_finalized_truncated_output (WH4 core + G + extraction)",
+    "not_recommended": "public_permutation_equal_security_to_WH_R5",
+    "peeling": "G^{-1}(P(x))=C4(x) verified exact — full-output zs PASS does not imply public-perm security",
+    "zero_sum_dual": {"full_G_compose_C4": "PASS (729)", "peeled_C4": "FAIL (81)"},
+    "artifact": "scripts/out/degree_booster_claim_analysis.json"
+  },
+  "verdict": {
+    "best_candidate": "WH-4 + Feistel booster B",
+    "performance": "0.994 us vs 1.077 us WH-R5 (−7.7%), inside 0.80–0.95 μs aspirational band",
+    "zero_sum": "PASS (729 > 128)",
+    "caveats": [
+      "Diffusion proxy loses one superbox vs R=5 (960 vs 1280 bits heuristic)",
+      "Macaulay/CICO at R_eff=4 not equal to R=5",
+      "Coordinate-wise A nearly ties R=5 latency; C too expensive",
+      "Feistel B avoids WH in finalizer — main performance win"
+    ],
+    "vs_spectral_cube": "Degree booster B is faster than WH-R5; spectral Φ R=3 was 1.60 us and still zs-FAIL"
+  }
+}

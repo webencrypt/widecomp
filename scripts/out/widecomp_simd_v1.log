@@ -1,0 +1,4 @@
+CORRECTNESS_OK
+WideComp_{64,16} benchmark iterations=2000000
+BENCH name=widecomp-scalar us=0.797484
+BENCH name=widecomp-simd us=637.187658

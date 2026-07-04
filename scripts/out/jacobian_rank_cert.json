@@ -1,0 +1,140 @@
+{
+  "scheme": "WideComp-64-16",
+  "claim": "Jacobian J_H(x_0) has rank 16 over F_p; a specific 16x16 minor has nonzero determinant.",
+  "consequence": "Algebraic independence of the 16 output coordinates as functions of the 64 input coordinates over F_p; in particular, no nontrivial polynomial relation R(Y_0,...,Y_15) can hold identically.",
+  "method": "Exact chain-rule computation of J_H(x_0) = J_G(z_R) * prod_{r=R-1..0} (Rot . WH . diag(3*(z_r+RC_r)^2)); rank and one 16x16 minor determinant computed by Gauss elimination over F_p.",
+  "p": 2130706433,
+  "n_inputs": 64,
+  "n_outputs": 16,
+  "rounds": 3,
+  "base_seed": 20250701,
+  "base_hash": "cdf33d0e05407164",
+  "rank_JH_mod_p": 16,
+  "rank_target": 16,
+  "pivot_columns_J": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "minor_determinant_mod_p": 1411851167,
+  "cross_check_random_16_col_subsets": [
+    {
+      "cols": [
+        2,
+        3,
+        8,
+        12,
+        23,
+        29,
+        30,
+        33,
+        35,
+        36,
+        38,
+        52,
+        53,
+        54,
+        61,
+        62
+      ],
+      "det_mod_p": 968831203
+    },
+    {
+      "cols": [
+        5,
+        6,
+        7,
+        9,
+        13,
+        14,
+        17,
+        20,
+        26,
+        34,
+        35,
+        36,
+        37,
+        39,
+        46,
+        59
+      ],
+      "det_mod_p": 476944588
+    },
+    {
+      "cols": [
+        9,
+        10,
+        11,
+        15,
+        18,
+        24,
+        27,
+        29,
+        43,
+        44,
+        46,
+        47,
+        48,
+        49,
+        50,
+        61
+      ],
+      "det_mod_p": 1608018339
+    },
+    {
+      "cols": [
+        0,
+        3,
+        12,
+        13,
+        16,
+        20,
+        25,
+        32,
+        37,
+        38,
+        40,
+        42,
+        43,
+        46,
+        55,
+        63
+      ],
+      "det_mod_p": 1888121950
+    },
+    {
+      "cols": [
+        10,
+        11,
+        15,
+        17,
+        21,
+        22,
+        23,
+        30,
+        32,
+        43,
+        46,
+        49,
+        56,
+        57,
+        60,
+        63
+      ],
+      "det_mod_p": 514525577
+    }
+  ]
+}

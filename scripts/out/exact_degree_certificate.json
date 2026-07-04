@@ -1,0 +1,63 @@
+{
+  "symbolic_certificate": {
+    "n": 4,
+    "R": 3,
+    "n_factors": 4,
+    "max_degree": 108,
+    "theory": 108,
+    "exact_match": true,
+    "witness_monomials": [
+      [
+        108,
+        0,
+        0,
+        0
+      ],
+      [
+        102,
+        6,
+        0,
+        0
+      ],
+      [
+        102,
+        0,
+        6,
+        0
+      ]
+    ]
+  },
+  "univariate_n64": {
+    "method": "univariate_projection_forward_difference",
+    "coord": 0,
+    "samples": 180,
+    "trials": 3,
+    "results": [
+      {
+        "trial": 0,
+        "detected_degree": 162,
+        "target": 162
+      },
+      {
+        "trial": 1,
+        "detected_degree": 162,
+        "target": 162
+      },
+      {
+        "trial": 2,
+        "detected_degree": 162,
+        "target": 162
+      }
+    ],
+    "all_match_162": true
+  },
+  "WideComp-64-16": {
+    "d_vis": 162,
+    "equality": "compositional + symbolic n=4 + univariate projection n=64",
+    "conditions": [
+      "WH F_p-linear; cube degree\u00d73 per round",
+      "six independent DEG6 affine factors",
+      "nonzero finalizer constants"
+    ]
+  }
+}

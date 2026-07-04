@@ -1,0 +1,160 @@
+{
+  "harness": {
+    "cpu": "Intel i7-14700KF",
+    "compiler": "gcc -O3",
+    "mode": "scalar",
+    "iterations": 2000000,
+    "warmup": 5000,
+    "workload": "Merkle compression 64 -> 16",
+    "runs": 5,
+    "primary_binary": "bench/bench_compress_64_16.c"
+  },
+  "table_a_external_compress": {
+    "poseidon_compress": {
+      "runs": 5,
+      "median_us": 78.383,
+      "min_us": 78.225,
+      "max_us": 79.214,
+      "mean_us": 78.532
+    },
+    "poseidon2_compress": {
+      "runs": 5,
+      "median_us": 14.804,
+      "min_us": 14.712,
+      "max_us": 14.87,
+      "mean_us": 14.808
+    },
+    "anemoi_compress": {
+      "runs": 5,
+      "median_us": 106.768,
+      "min_us": 106.022,
+      "max_us": 107.21,
+      "mean_us": 106.654
+    },
+    "griffin_compress": {
+      "runs": 5,
+      "median_us": 68.542,
+      "min_us": 68.104,
+      "max_us": 68.992,
+      "mean_us": 68.598
+    },
+    "widecomp_64_16": {
+      "runs": 5,
+      "median_us": 0.715,
+      "min_us": 0.703,
+      "max_us": 0.72,
+      "mean_us": 0.713
+    }
+  },
+  "table_b_ablation": {
+    "wide_mds_r4": {
+      "runs": 5,
+      "median_us": 34.976,
+      "min_us": 34.937,
+      "max_us": 35.195,
+      "mean_us": 35.036
+    },
+    "wh3_squeeze_t16": {
+      "runs": 5,
+      "median_us": 0.615,
+      "min_us": 0.611,
+      "max_us": 0.627,
+      "mean_us": 0.618
+    },
+    "wh4_qofg_t16": {
+      "runs": 5,
+      "median_us": 0.881,
+      "min_us": 0.873,
+      "max_us": 0.895,
+      "mean_us": 0.881
+    },
+    "widecomp_64_16": {
+      "runs": 5,
+      "median_us": 0.715,
+      "min_us": 0.703,
+      "max_us": 0.72,
+      "mean_us": 0.713
+    },
+    "wh5_squeeze_t16": {
+      "runs": 5,
+      "median_us": 1.087,
+      "min_us": 1.07,
+      "max_us": 1.089,
+      "mean_us": 1.081
+    }
+  },
+  "internal_speedup_pct": 34.2,
+  "all_latencies": {
+    "wide_mds_r4": {
+      "runs": 5,
+      "median_us": 34.976,
+      "min_us": 34.937,
+      "max_us": 35.195,
+      "mean_us": 35.036
+    },
+    "poseidon_compress": {
+      "runs": 5,
+      "median_us": 78.383,
+      "min_us": 78.225,
+      "max_us": 79.214,
+      "mean_us": 78.532
+    },
+    "poseidon2_compress": {
+      "runs": 5,
+      "median_us": 14.804,
+      "min_us": 14.712,
+      "max_us": 14.87,
+      "mean_us": 14.808
+    },
+    "anemoi_compress": {
+      "runs": 5,
+      "median_us": 106.768,
+      "min_us": 106.022,
+      "max_us": 107.21,
+      "mean_us": 106.654
+    },
+    "anemoi_jive_compress": {
+      "runs": 5,
+      "median_us": 106.575,
+      "min_us": 105.732,
+      "max_us": 106.886,
+      "mean_us": 106.472
+    },
+    "griffin_compress": {
+      "runs": 5,
+      "median_us": 68.542,
+      "min_us": 68.104,
+      "max_us": 68.992,
+      "mean_us": 68.598
+    },
+    "wh3_squeeze_t16": {
+      "runs": 5,
+      "median_us": 0.615,
+      "min_us": 0.611,
+      "max_us": 0.627,
+      "mean_us": 0.618
+    },
+    "wh4_qofg_t16": {
+      "runs": 5,
+      "median_us": 0.881,
+      "min_us": 0.873,
+      "max_us": 0.895,
+      "mean_us": 0.881
+    },
+    "widecomp_64_16": {
+      "runs": 5,
+      "median_us": 0.715,
+      "min_us": 0.703,
+      "max_us": 0.72,
+      "mean_us": 0.713
+    },
+    "wh5_squeeze_t16": {
+      "runs": 5,
+      "median_us": 1.087,
+      "min_us": 1.07,
+      "max_us": 1.089,
+      "mean_us": 1.081
+    },
+    "internal_speedup_pct": 30.7
+  }
+}

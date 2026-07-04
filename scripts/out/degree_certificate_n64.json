@@ -1,0 +1,319 @@
+{
+  "scheme": "WideComp-64-16",
+  "claim": "d_vis(y_i) = 162 for all i in {0,...,15}",
+  "method": "univariate projection + forward-difference; verifier in script",
+  "target_degree": 162,
+  "n_outputs": 16,
+  "n_certified": 16,
+  "n_independently_verified": 16,
+  "all_certified": true,
+  "certificates": [
+    {
+      "output_i": 0,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 0,
+      "leading_const_at_162": 631125213,
+      "leading_coeff_t162": 1795986205,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 0,
+          "leading_const_at_162": 631125213,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 1,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 1,
+      "leading_const_at_162": 1499581220,
+      "leading_coeff_t162": 334720228,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 1,
+          "leading_const_at_162": 1499581220,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 2,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 2,
+      "leading_const_at_162": 1499581220,
+      "leading_coeff_t162": 334720228,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 2,
+          "leading_const_at_162": 1499581220,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 3,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 3,
+      "leading_const_at_162": 631125213,
+      "leading_coeff_t162": 1795986205,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 3,
+          "leading_const_at_162": 631125213,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 4,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 11,
+      "leading_const_at_162": 1260351621,
+      "leading_coeff_t162": 755979405,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 4,
+          "leading_const_at_162": 0,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        },
+        {
+          "direction_j": 11,
+          "leading_const_at_162": 1260351621,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 5,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 12,
+      "leading_const_at_162": 274233425,
+      "leading_coeff_t162": 574654972,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 5,
+          "leading_const_at_162": 0,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        },
+        {
+          "direction_j": 12,
+          "leading_const_at_162": 274233425,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 6,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 13,
+      "leading_const_at_162": 484824788,
+      "leading_coeff_t162": 1872254867,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 6,
+          "leading_const_at_162": 0,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        },
+        {
+          "direction_j": 13,
+          "leading_const_at_162": 484824788,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 7,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 7,
+      "leading_const_at_162": 918466790,
+      "leading_coeff_t162": 1182529975,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 7,
+          "leading_const_at_162": 918466790,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 8,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 8,
+      "leading_const_at_162": 843830488,
+      "leading_coeff_t162": 2014494571,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 8,
+          "leading_const_at_162": 843830488,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 9,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 9,
+      "leading_const_at_162": 476697783,
+      "leading_coeff_t162": 1760512692,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 9,
+          "leading_const_at_162": 476697783,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 10,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 10,
+      "leading_const_at_162": 1697413382,
+      "leading_coeff_t162": 2032373319,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 10,
+          "leading_const_at_162": 1697413382,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 11,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 11,
+      "leading_const_at_162": 13003208,
+      "leading_coeff_t162": 178787480,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 11,
+          "leading_const_at_162": 13003208,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 12,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 12,
+      "leading_const_at_162": 1856473008,
+      "leading_coeff_t162": 1556051461,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 12,
+          "leading_const_at_162": 1856473008,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 13,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 13,
+      "leading_const_at_162": 150772256,
+      "leading_coeff_t162": 475095389,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 13,
+          "leading_const_at_162": 150772256,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 14,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 14,
+      "leading_const_at_162": 704275674,
+      "leading_coeff_t162": 628291216,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 14,
+          "leading_const_at_162": 704275674,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    },
+    {
+      "output_i": 15,
+      "base_seed": 1234567,
+      "base_hash": "df7095fc844d20be",
+      "direction_j": 15,
+      "leading_const_at_162": 995655992,
+      "leading_coeff_t162": 1971378261,
+      "vanishes_at_163": true,
+      "tried": [
+        {
+          "direction_j": 15,
+          "leading_const_at_162": 995655992,
+          "constant_pattern_at_162": true,
+          "vanishes_at_163": true
+        }
+      ],
+      "exact_degree_certified": true
+    }
+  ],
+  "verifier_function": "scripts/degree_certificate_n64.py: verify_certificate(cert)"
+}

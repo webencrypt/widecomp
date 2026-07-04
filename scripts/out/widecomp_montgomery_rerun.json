@@ -1,0 +1,15 @@
+{
+  "harness": {
+    "source": "bench/widecomp_montgomery.c",
+    "cpu": "Intel i7-14700KF (WSL2 rerun, 2026-06-22)",
+    "compiler": "gcc -O3 -mavx2 -mfma",
+    "iterations": 2000000,
+    "warmup": 5000,
+    "correctness": "CORRECTNESS_OK (ref == mont-scalar == mont-simd)"
+  },
+  "latencies_us": {
+    "widecomp_ref_scalar": 0.709411,
+    "widecomp_mont_scalar": 0.739426,
+    "widecomp_mont_simd_avx2": 0.560956
+  }
+}

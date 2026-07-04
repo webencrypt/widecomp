@@ -1,0 +1,55 @@
+{
+  "harness": {
+    "source": "bench/bench_afh_compress_vs_sponge.c",
+    "cpu": "Intel i7-14700KF (WSL2 rerun, 2026-06-22)",
+    "compiler": "gcc -O3 (scalar)",
+    "field_prime": 2130706433,
+    "state_n": 64,
+    "output_t": 16,
+    "iters_single": 2000000,
+    "iters_hash": "500000 (lengths<=384); 200000 (<=1536); 100000 (3072)",
+    "note": "WideHash IV uses WCP_WIDEHASH_IV_DEFAULT from regenerated published constants."
+  },
+  "single_call_latency_us": {
+    "widecomp_r3_deg6": 0.727094,
+    "sponge_perm_r5": 1.044311,
+    "ratio_widecomp_over_sponge_perm": 0.696,
+    "speedup_pct": 30.4
+  },
+  "muls_per_block": {
+    "widecomp": 464,
+    "sponge_r5": 640,
+    "sponge_r3_insecure": 384
+  },
+  "rate_words_per_block": {
+    "widecomp_chain": 45,
+    "sponge": 48
+  },
+  "muls_per_absorbed_word": {
+    "widecomp_chain": 10.31,
+    "sponge_r5": 13.33,
+    "sponge_r3_insecure": 8.0,
+    "comp_chain_save_vs_sponge_r5_pct": 22.7
+  },
+  "throughput_us_for_message_length": {
+    "45":   {"sponge_r5": 1.063727,  "comp_chain": 0.732376,  "sponge_r3_insecure": 0.630183},
+    "48":   {"sponge_r5": 1.063545,  "comp_chain": 1.503526,  "sponge_r3_insecure": 0.627572},
+    "96":   {"sponge_r5": 2.117669,  "comp_chain": 2.247970,  "sponge_r3_insecure": 1.267392},
+    "192":  {"sponge_r5": 4.244235,  "comp_chain": 3.746314,  "sponge_r3_insecure": 2.512053},
+    "384":  {"sponge_r5": 8.511547,  "comp_chain": 6.895643,  "sponge_r3_insecure": 5.111690},
+    "768":  {"sponge_r5": 17.077750, "comp_chain": 13.563622, "sponge_r3_insecure": 10.154082},
+    "1536": {"sponge_r5": 33.917769, "comp_chain": 26.132893, "sponge_r3_insecure": 19.935873},
+    "3072": {"sponge_r5": 67.379884, "comp_chain": 52.404894, "sponge_r3_insecure": 40.453088}
+  },
+  "throughput_words_per_us_steady_3072w": {
+    "comp_chain": 58.62,
+    "sponge_r5": 45.59,
+    "sponge_r3_insecure": 75.94,
+    "comp_chain_over_sponge_r5": 1.286
+  },
+  "interpretation": {
+    "main_claim": "Compression-chain mode is faster than sponge R=5 at every message length >= 192 words; one-shot 64->16 is also faster.",
+    "honest_caveat_same_core": "At identical R=3 core, sponge_r3 (insecure, only for ablation) is fastest because its absorption rate is 48 words/block vs 45 for comp-chain.",
+    "round_jump_argument": "Cube degree per round: 3^3=27, 3^4=81, 3^5=243. Sponge requires degree > 128 across the entire state, hence R>=5. Compression-chain only exposes 16 outputs, allowing R=3 + DEG6-OFG (visible degree 162)."
+  }
+}

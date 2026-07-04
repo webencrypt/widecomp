@@ -1,0 +1,43 @@
+{
+  "field_prime_p": 2130706433,
+  "p_minus_1": 2130706432,
+  "p_minus_1_factors": "2^24 * 127 (127 is prime)",
+  "gcd_3_p_minus_1": 1,
+  "x3_is_permutation_of_Fp": true,
+  "small_prime_ddt": {
+    "p": 31,
+    "empirical_max": 2,
+    "argmax_a_b": [
+      1,
+      1
+    ],
+    "analytic_max": 2,
+    "match": true
+  },
+  "small_prime_lat": {
+    "p": 13,
+    "empirical_max_abs": 6.953280226811526,
+    "argmax_alpha_beta": [
+      0,
+      6
+    ],
+    "weil_bound_2_sqrt_p": 7.211102550927978,
+    "below_weil_bound": true
+  },
+  "wh_branch_number": 16,
+  "R_core_rounds": 3,
+  "active_sbox_min": 17,
+  "active_sbox_argument": "R=3 S-box layers separated by R-1=2 WH layers each of branch 16. Pairing constraints a_r + a_{r+1} >= 16 with a_r >= 1 give optimum (a_0, a_1, a_2) = (1, 15, 1), summing to 17.",
+  "trail_bounds_log2": {
+    "log2_p": 30.98868468744926,
+    "log2_dp_per_sbox_max": -29.98868468744926,
+    "log2_corr_per_sbox_max": -14.49434234372463,
+    "log2_dp_trail_max": -509.80763968663746,
+    "log2_corr_trail_max": -246.40381984331873,
+    "log2_lp_trail_max": -492.80763968663746
+  },
+  "margin_over_128bit": {
+    "differential_bits": 381.80763968663746,
+    "linear_bits": 364.80763968663746
+  }
+}

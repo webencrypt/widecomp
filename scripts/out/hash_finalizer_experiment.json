@@ -1,0 +1,163 @@
+{
+  "verdict": {
+    "paper_title_direction": "Hash-oriented WH-4 + finalizer performance",
+    "construction": "h(x) = \u03c0(G(C_4(x))); \u03c0 = rate-32 squeeze or linear projection",
+    "claim": "Faster hash/sponge permutation than WH-R5 at matched visible-output degree barrier; does NOT claim public-permutation equivalence.",
+    "dropped_requirements": [
+      "Full-state branch number match to R=5",
+      "Public permutation indistinguishability from WH-R5",
+      "Macaulay margin of R=5 (inherits R_eff=4)"
+    ],
+    "retained_requirements": {
+      "visible_zero_sum_degree": "PASS for WH4G_* (729 heuristic)",
+      "peel_path_blocked": true,
+      "low_weight_visible_no_red_witness": true,
+      "macaulay_R_eff4": 1401.6028212271594,
+      "macaulay_R5_baseline": 1753.907087171946,
+      "cico_R_eff4": 1049.391269385972,
+      "not_claimed": "full public permutation security equivalent to WH-R5"
+    },
+    "results": {
+      "checklist": {
+        "visible_zero_sum_degree": "PASS for WH4G_* (729 heuristic)",
+        "peel_path_blocked": true,
+        "low_weight_visible_no_red_witness": true,
+        "macaulay_R_eff4": 1401.6028212271594,
+        "macaulay_R5_baseline": 1753.907087171946,
+        "cico_R_eff4": 1049.391269385972,
+        "not_claimed": "full public permutation security equivalent to WH-R5"
+      },
+      "visible_degree": {
+        "WH5_visible_rate32": {
+          "est_degree": 243,
+          "zs_pass": true
+        },
+        "WH4_visible_rate32": {
+          "est_degree": 81,
+          "zs_pass": false
+        },
+        "WH4G_visible_rate32": {
+          "est_degree": 729,
+          "zs_pass": true,
+          "note": "Each visible coord is nonlinear in all C4 coords via Feistel G"
+        },
+        "WH4G_proj16": {
+          "est_degree": 729,
+          "zs_pass": true,
+          "note": "\u03c0 is many-to-one; peeling path removed"
+        }
+      },
+      "peeling": {
+        "trials": 200,
+        "full_state_Ginv_recovers_C4": true,
+        "visible_only_accidental_C4_recovery": 0,
+        "capacity_hidden_coords": 32,
+        "implication": "Sponge rate-only output hides 32 coords needed for G^{-1}"
+      },
+      "sponge_model": {
+        "state_width": 64,
+        "rate_field_elements": 32,
+        "capacity_field_elements": 32,
+        "capacity_bits_approx": 992,
+        "peel_requires": "all 64 coordinates of G(C4(x))",
+        "attacker_gets": "only rate (32) field elements per squeeze",
+        "G_inv_available": false,
+        "C4_directly_available": false
+      },
+      "scheme_metrics": {
+        "WH5_rate32": {
+          "avalanche_visible": 1.0,
+          "low_weight": {
+            "trials": 40000,
+            "sparse_visible_hits": 0,
+            "best_in_out_wt": [
+              1,
+              32
+            ]
+          },
+          "dual_visible": {
+            "trials": 30000,
+            "low_wt_x_and_visible_hx": 0
+          }
+        },
+        "WH4_rate32_FAIL_zs": {
+          "avalanche_visible": 1.0,
+          "low_weight": {
+            "trials": 40000,
+            "sparse_visible_hits": 0,
+            "best_in_out_wt": [
+              1,
+              32
+            ]
+          },
+          "dual_visible": {
+            "trials": 30000,
+            "low_wt_x_and_visible_hx": 0
+          }
+        },
+        "WH4G_rate32": {
+          "avalanche_visible": 1.0,
+          "low_weight": {
+            "trials": 40000,
+            "sparse_visible_hits": 0,
+            "best_in_out_wt": [
+              1,
+              32
+            ]
+          },
+          "dual_visible": {
+            "trials": 30000,
+            "low_wt_x_and_visible_hx": 0
+          }
+        },
+        "WH4G_proj16": {
+          "avalanche_visible": 1.0,
+          "low_weight": {
+            "trials": 40000,
+            "sparse_visible_hits": 0,
+            "best_in_out_wt": [
+              1,
+              16
+            ]
+          },
+          "dual_visible": {
+            "trials": 30000,
+            "low_wt_x_and_visible_hx": 0
+          }
+        },
+        "WH4G_proj8": {
+          "avalanche_visible": 1.0,
+          "low_weight": {
+            "trials": 40000,
+            "sparse_visible_hits": 0,
+            "best_in_out_wt": [
+              1,
+              8
+            ]
+          },
+          "dual_visible": {
+            "trials": 30000,
+            "low_wt_x_and_visible_hx": 30000
+          }
+        },
+        "WH4G_half32": {
+          "avalanche_visible": 1.0,
+          "low_weight": {
+            "trials": 40000,
+            "sparse_visible_hits": 0,
+            "best_in_out_wt": [
+              1,
+              32
+            ]
+          },
+          "dual_visible": {
+            "trials": 30000,
+            "low_wt_x_and_visible_hx": 0
+          }
+        }
+      }
+    },
+    "next_bench": "bench/bench_hash_finalizer.c (sponge + compress)"
+  },
+  "runtime_sec": 123.99
+}

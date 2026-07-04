@@ -1,0 +1,44 @@
+{
+  "scheme": "WideComp-64-16",
+  "method": "Single-input-bit flip; output Hamming distance over 16*31=496 bits",
+  "trials": 4000,
+  "per_bit_flip_prob": {
+    "mean": 0.499424,
+    "min": 0.47425,
+    "max": 0.51975,
+    "std": 0.007621,
+    "ideal_mean": 0.5
+  },
+  "output_diff_hamming_weight": {
+    "mean": 247.7142,
+    "std": 11.1822,
+    "ideal_mean": 248.0,
+    "ideal_std": 11.1355
+  },
+  "chi_square_low_byte_max_deviation": {
+    "per_output_max": [
+      0.002844,
+      0.002656,
+      0.003344,
+      0.003344,
+      0.003094,
+      0.002594,
+      0.002844,
+      0.002906,
+      0.002406,
+      0.002844,
+      0.002594,
+      0.003344,
+      0.002844,
+      0.002344,
+      0.003344,
+      0.003094
+    ],
+    "summary_max": 0.003344
+  },
+  "notes": [
+    "Per-bit flip probability is close to 0.5 across all 496 output bits.",
+    "Output-difference Hamming weight follows the binomial(0.5, 496) prediction.",
+    "Empirical sanity check; not a substitute for the algebraic-degree certificate."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "verdict": {
+    "design": "WH-3 + DEG5-OFG (5-term product finalizer)",
+    "formula": "y_i = x_i + prod_{j=0}^{4}(x_{i+a_j}+c_{i,j})",
+    "degree": {
+      "core_R3": 27,
+      "visible": 135,
+      "zs_pass": true
+    },
+    "mul_cost": {
+      "per_output": 4,
+      "t8": 32,
+      "t16": 64,
+      "t32": 128
+    },
+    "claim_scope": "fixed-length hash / Merkle \u2014 same as OFG (not general sponge)",
+    "performance_target": "0.61us + epsilon -> 30-35% vs WH-R5 (see bench_deg5_ofg.c)",
+    "risk": "R=3 diffusion margin lower; degree 135 only barely above 128"
+  },
+  "runtime_sec": 0.57
+}

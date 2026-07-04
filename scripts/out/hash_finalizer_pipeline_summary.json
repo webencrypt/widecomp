@@ -1,0 +1,49 @@
+{
+  "paper_direction": "Hash-oriented WH-4 + finalizer performance (Paper B)",
+  "construction": "h(x) = pi(G(C_4(x))); pi = rate-32 sponge squeeze or linear projection",
+  "security_model": "hash/sponge/truncated-output — NOT public permutation",
+  "design_constraints": {
+    "retain": [
+      "visible-output zero-sum degree > 128",
+      "peel path blocked (capacity hides G^{-1})",
+      "no low-weight visible witness (heuristic 40k trials)",
+      "CICO/Macaulay not worse than bare R=4"
+    ],
+    "drop": [
+      "full-state public-perm equivalence to WH-R5",
+      "full-state branch number match",
+      "Macaulay margin of R=5"
+    ]
+  },
+  "security_results": {
+    "WH4G_visible_degree": 729,
+    "WH4_visible_degree": 81,
+    "WH5_visible_degree": 243,
+    "peel_blocked_visible_only": true,
+    "capacity_hidden_field_elements": 32,
+    "macaulay_R4": 1402,
+    "macaulay_R5": 1754
+  },
+  "scalar_bench_us": {
+    "perm_squeeze_WH_R5": 1.056,
+    "perm_squeeze_WH4G": 0.961,
+    "dm_compress_WH_R5": 1.059,
+    "dm_compress_WH4G": 0.962,
+    "sponge_step_WH_R5": 1.046,
+    "sponge_step_WH4G": 0.969,
+    "speedup_pct_range": "7.3-9.1"
+  },
+  "recommended_extractor": "rate-32 sponge squeeze (matches production wisp_sponge framing)",
+  "artifacts": [
+    "scripts/hash_finalizer_experiment.py",
+    "scripts/out/hash_finalizer_experiment.json",
+    "bench/bench_hash_finalizer.c",
+    "scripts/degree_booster_claim_analysis.py"
+  ],
+  "narrative": [
+    "WH-R5 = conservative baseline (safe, slightly expensive)",
+    "WH-R4 alone fails zero-sum on visible coords",
+    "Cheap Feistel G restores visible degree; pi blocks peeling",
+    "End-to-end sponge/compress ~8-9% faster than WH-R5"
+  ]
+}

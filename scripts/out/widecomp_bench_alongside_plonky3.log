@@ -1,0 +1,11 @@
+compress_64_16 benchmark iterations=2000000
+BENCH key=wide_mds_r4 name=wide-mds-r4 us=37.014107
+BENCH key=poseidon_compress name=poseidon-compress us=81.574761
+BENCH key=poseidon2_compress name=poseidon2-compress us=15.365810
+BENCH key=anemoi_compress name=anemoi-compress us=112.652316
+BENCH key=anemoi_jive_compress name=anemoi-jive-compress us=113.223449
+BENCH key=griffin_compress name=griffin-compress us=73.866194
+BENCH key=wh3_squeeze_t16 name=wh3-squeeze-t16 us=0.619762
+BENCH key=wh4_qofg_t16 name=wh4-qofg-t16 us=0.909497
+BENCH key=widecomp_64_16 name=widecomp-64-16 us=0.701936
+BENCH key=wh5_squeeze_t16 name=wh5-squeeze-t16 us=1.138287

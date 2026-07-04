@@ -1,0 +1,5 @@
+CORRECTNESS_OK (ref == mont-scalar == mont-simd)
+WideComp_{64,16} Montgomery benchmark iterations=2000000
+BENCH name=widecomp-ref-scalar          us=0.729050
+BENCH name=widecomp-mont-scalar         us=0.834548
+BENCH name=widecomp-mont-simd           us=0.605697

@@ -1,0 +1,46 @@
+{
+  "scheme": "WideComp-64-16",
+  "claim": "For each q in {2, 3, 4}: no nonzero polynomial R(Y_0,...,Y_15) of total degree <= q satisfies R(H(x)) = 0 on the sampled inputs.",
+  "method": "Evaluate all C(16+q, q) monomials on S > C(16+q, q) seeded random samples of H; check that the S x #monom matrix has full column rank over F_p.",
+  "interpretation": "Bounded certificate.  Not a proof of algebraic security.  Does not restrict relations of degree > q or relations of any degree that hold only on strict subvarieties not touched by the samples.",
+  "p": 2130706433,
+  "n_out": 16,
+  "results_by_q": [
+    {
+      "q": 2,
+      "n_monomials": 153,
+      "samples": 217,
+      "sample_seed": 12639747,
+      "rank_mod_p": 153,
+      "rank_is_full": true,
+      "relation_ruled_out": true,
+      "matrix_build_time_s": 0.07,
+      "rank_compute_time_s": 0.02,
+      "evaluations_hash": "f8fabae8932a9ea4"
+    },
+    {
+      "q": 3,
+      "n_monomials": 969,
+      "samples": 1033,
+      "sample_seed": 12639748,
+      "rank_mod_p": 969,
+      "rank_is_full": true,
+      "relation_ruled_out": true,
+      "matrix_build_time_s": 2.726,
+      "rank_compute_time_s": 1.869,
+      "evaluations_hash": "27405808d19cb827"
+    },
+    {
+      "q": 4,
+      "n_monomials": 4845,
+      "samples": 5087,
+      "sample_seed": 12639749,
+      "rank_mod_p": 4845,
+      "rank_is_full": true,
+      "relation_ruled_out": true,
+      "matrix_build_time_s": 15.35,
+      "rank_compute_time_s": 314.425,
+      "evaluations_hash": "7da76aa698d188a8"
+    }
+  ]
+}

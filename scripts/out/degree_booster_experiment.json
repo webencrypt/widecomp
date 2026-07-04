@@ -1,0 +1,51 @@
+{
+  "verdict": {
+    "degree_booster_A": {
+      "degree": 405,
+      "zs_pass": true
+    },
+    "degree_booster_B": {
+      "degree": 729,
+      "zs_pass": true
+    },
+    "degree_booster_C": {
+      "degree": 243,
+      "zs_pass": true
+    },
+    "diff_proxy_R4_vs_R5": "R4 schemes lose one wide-trail superbox (960 vs 1280 bits proxy) \u2014 diffusion margin lower",
+    "heuristic_results": {
+      "WH-R5": {
+        "avalanche": 1.0,
+        "min_output_wt_low_input": 64,
+        "trials": 20000,
+        "degree": 243
+      },
+      "WH-R4": {
+        "avalanche": 1.0,
+        "min_output_wt_low_input": 64,
+        "trials": 20000,
+        "degree": 81
+      },
+      "WH4+A": {
+        "avalanche": 1.0,
+        "min_output_wt_low_input": 64,
+        "trials": 20000,
+        "degree": 405
+      },
+      "WH4+B": {
+        "avalanche": 1.0,
+        "min_output_wt_low_input": 64,
+        "trials": 20000,
+        "degree": 729
+      },
+      "WH4+C": {
+        "avalanche": 1.0,
+        "min_output_wt_low_input": 64,
+        "trials": 20000,
+        "degree": 243
+      }
+    },
+    "performance_target_us": "0.80-0.95 vs WH-R5 ~1.02 (see bench_degree_booster.c)"
+  },
+  "runtime_sec": 25.02
+}

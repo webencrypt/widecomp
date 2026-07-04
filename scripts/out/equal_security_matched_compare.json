@@ -1,0 +1,59 @@
+{
+  "wh_reference": {
+    "N": 64,
+    "R": 5,
+    "B": 16,
+    "n_active": 32,
+    "diff_margin_bits": 959.6379099983764,
+    "zerosum_degree": 243
+  },
+  "tier_a_joint_lambda128": {
+    "binding_constraint": "zero-sum 3^R > 128 => R >= 5",
+    "awh_can_reduce_R": false,
+    "awh_can_reduce_N": false,
+    "awh_at_same_params": {
+      "N": 64,
+      "R": 5,
+      "B_conditional": 24,
+      "n_active": 48,
+      "diff_overprovision_pct": 50.0
+    }
+  },
+  "tier_b_diff_matched": {
+    "target_n_active": 32,
+    "exact_match_possible_with_B24": false,
+    "closest_R4_B24": {
+      "n_active": 48,
+      "zero_sum_passes": false
+    }
+  },
+  "tier_c_wh_upgrade": {
+    "strong_form_match": {
+      "wh": {
+        "N": 64,
+        "R": 6,
+        "B": 16,
+        "n_active": 48
+      },
+      "awh": {
+        "N": 64,
+        "R": 5,
+        "B_conditional": 24,
+        "n_active": 48
+      },
+      "wh_scalar_us_measured": 1.203,
+      "awh_scalar_us_measured": 2.161,
+      "ratio_awh_over_wh": 1.796
+    },
+    "interpretation": "WH upgraded to R=6 to match AWH R=5 strong-form n_active=48. AWH still ~1.8x slower at equal differential margin."
+  },
+  "performance_scalar_us": {
+    "wh_64_5_measured": 1.045,
+    "awh_64_5_measured": 2.135,
+    "ratio_same_params": 2.043,
+    "wh_64_6_measured": 1.203,
+    "awh_64_5_measured_matched": 2.161,
+    "ratio_diff_equal_n48": 1.796
+  },
+  "verdict": "AWH cannot downgrade R at joint \u03bb=128. Symmetrically, WH R=6 matches AWH R=5 on n_active=48 (strong-form B=24), but AWH remains ~1.8\u00d7 slower. No performance case for AWH-WISP-p even after equal-security alignment."
+}

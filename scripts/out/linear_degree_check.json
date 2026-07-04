@@ -1,0 +1,254 @@
+{
+  "scheme": "WideComp-64-16",
+  "base_seed": 1234567,
+  "directions_probed": 64,
+  "method": "For each lambda with wt(lambda)<=4 (unit, +/-1, and random small coeffs), check whether ANY direction j in {0..63} yields a nonzero degree-162 leading constant. Existence of such a direction certifies multivariate degree(L_lambda) = 162.",
+  "wt": {
+    "wt=1": {
+      "n_supports": 16,
+      "unit_no_direction_witness": 0,
+      "signed_pm1_total": 32,
+      "signed_pm1_no_direction_witness": 0,
+      "random_total": 128,
+      "random_no_direction_witness": 0
+    },
+    "wt=2": {
+      "n_supports": 120,
+      "unit_no_direction_witness": 0,
+      "signed_pm1_total": 480,
+      "signed_pm1_no_direction_witness": 0,
+      "random_total": 960,
+      "random_no_direction_witness": 0
+    },
+    "wt=3": {
+      "n_supports": 560,
+      "unit_no_direction_witness": 0,
+      "signed_pm1_total": 4480,
+      "signed_pm1_no_direction_witness": 0,
+      "random_total": 4480,
+      "random_no_direction_witness": 0
+    },
+    "wt=4": {
+      "n_supports": 1820,
+      "unit_no_direction_witness": 0,
+      "signed_pm1_total": 29120,
+      "signed_pm1_no_direction_witness": 0,
+      "random_total": 14560,
+      "random_no_direction_witness": 0
+    }
+  },
+  "single_direction_runs": [
+    {
+      "direction_j": 0,
+      "min_univariate_degree": 153,
+      "details": {
+        "wt=1": {
+          "n_supports": 16,
+          "unit_drops": 0,
+          "signed_pm1_total": 32,
+          "signed_pm1_drops": 0,
+          "random_total": 128,
+          "random_drops": 0,
+          "min_drop_degree_observed": null
+        },
+        "wt=2": {
+          "n_supports": 120,
+          "unit_drops": 55,
+          "signed_pm1_total": 480,
+          "signed_pm1_drops": 240,
+          "random_total": 960,
+          "random_drops": 6,
+          "min_drop_degree_observed": 153
+        },
+        "wt=3": {
+          "n_supports": 560,
+          "unit_drops": 0,
+          "signed_pm1_total": 4480,
+          "signed_pm1_drops": 0,
+          "random_total": 4480,
+          "random_drops": 14,
+          "min_drop_degree_observed": 153
+        },
+        "wt=4": {
+          "n_supports": 1820,
+          "unit_drops": 550,
+          "signed_pm1_total": 29120,
+          "signed_pm1_drops": 10920,
+          "random_total": 14560,
+          "random_drops": 40,
+          "min_drop_degree_observed": 153
+        }
+      }
+    },
+    {
+      "direction_j": 11,
+      "min_univariate_degree": 159,
+      "details": {
+        "wt=1": {
+          "n_supports": 16,
+          "unit_drops": 0,
+          "signed_pm1_total": 32,
+          "signed_pm1_drops": 0,
+          "random_total": 128,
+          "random_drops": 0,
+          "min_drop_degree_observed": null
+        },
+        "wt=2": {
+          "n_supports": 120,
+          "unit_drops": 0,
+          "signed_pm1_total": 480,
+          "signed_pm1_drops": 14,
+          "random_total": 960,
+          "random_drops": 0,
+          "min_drop_degree_observed": 159
+        },
+        "wt=3": {
+          "n_supports": 560,
+          "unit_drops": 0,
+          "signed_pm1_total": 4480,
+          "signed_pm1_drops": 0,
+          "random_total": 4480,
+          "random_drops": 0,
+          "min_drop_degree_observed": null
+        },
+        "wt=4": {
+          "n_supports": 1820,
+          "unit_drops": 0,
+          "signed_pm1_total": 29120,
+          "signed_pm1_drops": 60,
+          "random_total": 14560,
+          "random_drops": 0,
+          "min_drop_degree_observed": 159
+        }
+      }
+    },
+    {
+      "direction_j": 3,
+      "min_univariate_degree": 153,
+      "details": {
+        "wt=1": {
+          "n_supports": 16,
+          "unit_drops": 0,
+          "signed_pm1_total": 32,
+          "signed_pm1_drops": 0,
+          "random_total": 128,
+          "random_drops": 0,
+          "min_drop_degree_observed": null
+        },
+        "wt=2": {
+          "n_supports": 120,
+          "unit_drops": 0,
+          "signed_pm1_total": 480,
+          "signed_pm1_drops": 240,
+          "random_total": 960,
+          "random_drops": 0,
+          "min_drop_degree_observed": 153
+        },
+        "wt=3": {
+          "n_supports": 560,
+          "unit_drops": 0,
+          "signed_pm1_total": 4480,
+          "signed_pm1_drops": 0,
+          "random_total": 4480,
+          "random_drops": 0,
+          "min_drop_degree_observed": null
+        },
+        "wt=4": {
+          "n_supports": 1820,
+          "unit_drops": 0,
+          "signed_pm1_total": 29120,
+          "signed_pm1_drops": 10920,
+          "random_total": 14560,
+          "random_drops": 0,
+          "min_drop_degree_observed": 153
+        }
+      }
+    },
+    {
+      "direction_j": 27,
+      "min_univariate_degree": 159,
+      "details": {
+        "wt=1": {
+          "n_supports": 16,
+          "unit_drops": 0,
+          "signed_pm1_total": 32,
+          "signed_pm1_drops": 0,
+          "random_total": 128,
+          "random_drops": 0,
+          "min_drop_degree_observed": null
+        },
+        "wt=2": {
+          "n_supports": 120,
+          "unit_drops": 0,
+          "signed_pm1_total": 480,
+          "signed_pm1_drops": 8,
+          "random_total": 960,
+          "random_drops": 0,
+          "min_drop_degree_observed": 159
+        },
+        "wt=3": {
+          "n_supports": 560,
+          "unit_drops": 0,
+          "signed_pm1_total": 4480,
+          "signed_pm1_drops": 0,
+          "random_total": 4480,
+          "random_drops": 0,
+          "min_drop_degree_observed": null
+        },
+        "wt=4": {
+          "n_supports": 1820,
+          "unit_drops": 2,
+          "signed_pm1_total": 29120,
+          "signed_pm1_drops": 28,
+          "random_total": 14560,
+          "random_drops": 0,
+          "min_drop_degree_observed": 159
+        }
+      }
+    },
+    {
+      "direction_j": 43,
+      "min_univariate_degree": 159,
+      "details": {
+        "wt=1": {
+          "n_supports": 16,
+          "unit_drops": 0,
+          "signed_pm1_total": 32,
+          "signed_pm1_drops": 0,
+          "random_total": 128,
+          "random_drops": 0,
+          "min_drop_degree_observed": null
+        },
+        "wt=2": {
+          "n_supports": 120,
+          "unit_drops": 0,
+          "signed_pm1_total": 480,
+          "signed_pm1_drops": 4,
+          "random_total": 960,
+          "random_drops": 0,
+          "min_drop_degree_observed": 159
+        },
+        "wt=3": {
+          "n_supports": 560,
+          "unit_drops": 0,
+          "signed_pm1_total": 4480,
+          "signed_pm1_drops": 0,
+          "random_total": 4480,
+          "random_drops": 0,
+          "min_drop_degree_observed": null
+        },
+        "wt=4": {
+          "n_supports": 1820,
+          "unit_drops": 0,
+          "signed_pm1_total": 29120,
+          "signed_pm1_drops": 4,
+          "random_total": 14560,
+          "random_drops": 0,
+          "min_drop_degree_observed": 159
+        }
+      }
+    }
+  ],
+  "all_lambda_have_multivariate_degree_162": true,
+  "examples_without_witness": []
+}

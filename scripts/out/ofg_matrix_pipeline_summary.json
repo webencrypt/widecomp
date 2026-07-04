@@ -1,0 +1,39 @@
+{
+  "headline": "WH-3 + DEG6-OFG t=16",
+  "formula": "y_i = x_i + prod_{a in {0,7,19,31,43,55}}(x_{i+a}+c_{i,a})",
+  "tap_schedule": "dispersed offsets (not 0,16,32,48 blocks)",
+  "targets": {
+    "visible_degree": {"target": 162, "actual": 162, "pass": true},
+    "latency_us": {"target_max": 0.76, "actual": 0.723, "pass": true},
+    "speedup_vs_WH5_t16_pct": {"target_min": 25, "actual": 31.3, "pass": true},
+    "output_t": 16,
+    "usage": "Merkle compression / fixed-length hash"
+  },
+  "matrix_merkle_us": {
+    "WH3_DEG5_t8": 0.671,
+    "WH3_DEG5_t16": 0.704,
+    "WH3_DEG6_t8": 0.673,
+    "WH3_DEG6_t16": 0.723,
+    "WH4_qOFG_t16": 0.883,
+    "WH5_t16": 1.053
+  },
+  "output_kernel_collision_60k_trials": {
+    "WH3_DEG5_t8": {"zero_delta_y": 0, "pass": true},
+    "WH3_DEG5_t16": {"zero_delta_y": 0, "pass": true},
+    "WH3_DEG6_t8": {"zero_delta_y": 0, "pass": true},
+    "WH3_DEG6_t16": {"zero_delta_y": 0, "pass": true},
+    "WH4_qOFG_t16": {"zero_delta_y": 0, "pass": true},
+    "note": "Priority test G(P3(x))=G(P3(x+Delta)); no zero_dy witness found"
+  },
+  "roles": {
+    "WH3_DEG6_t16": "recommended final (degree margin + speed)",
+    "WH3_DEG5_t8_t16": "ultra-fast parameter set (degree 135 thin)",
+    "WH4_qOFG_t16": "conservative backup (-16%)"
+  },
+  "artifacts": [
+    "bench/bench_ofg_matrix.c",
+    "scripts/ofg_matrix_experiment.py",
+    "scripts/ofg_matrix_core.py",
+    "scripts/out/ofg_matrix_experiment.json"
+  ]
+}

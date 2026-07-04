@@ -1,0 +1,68 @@
+=== Compression-chain AFH vs Sponge AFH ===
+Field: p = 2130706433,  N = 64,  output = 16 words
+
+--- Part 1: Single-call latency (2M iters) ---
+  WideComp F(64→16): R=3 core + DEG6     0.737 us   (464 muls)
+  Sponge P(64→64):   R=5 cube_wh         1.047 us   (640 muls)
+  Ratio: WideComp / Sponge_perm = 0.704
+
+RESULT single_widecomp_us 0.736525
+RESULT single_sponge_perm_us 1.046701
+
+--- Part 2: Multi-block throughput (words/us) ---
+  Sponge R=5:     rate=48 words/block, 5 cube_wh rounds/block
+  Comp-chain:     rate=45 words/block, 3 cube_wh rounds + DEG6/block
+  Sponge R=3:     rate=48 words/block, 3 cube_wh rounds/block (INSECURE, for ablation)
+
+  msg_words   sponge_R5(us)  comp_chain(us) sponge_R3(us)   sp_wds/us  cc_wds/us 
+  45                   1.095          0.758          0.658      41.11     59.39
+RESULT sponge_R5_45w_us 1.094750
+RESULT comp_chain_45w_us 0.757646
+RESULT sponge_R3_45w_us 0.657708
+  48                   1.103          1.548          0.652      43.53     31.02
+RESULT sponge_R5_48w_us 1.102695
+RESULT comp_chain_48w_us 1.547572
+RESULT sponge_R3_48w_us 0.651641
+  96                   2.187          2.278          1.295      43.89     42.15
+RESULT sponge_R5_96w_us 2.187170
+RESULT comp_chain_96w_us 2.277699
+RESULT sponge_R3_96w_us 1.294907
+  192                  4.322          3.782          2.565      44.42     50.77
+RESULT sponge_R5_192w_us 4.322031
+RESULT comp_chain_192w_us 3.781746
+RESULT sponge_R3_192w_us 2.564858
+  384                  8.600          6.696          5.005      44.65     57.35
+RESULT sponge_R5_384w_us 8.599542
+RESULT comp_chain_384w_us 6.695957
+RESULT sponge_R3_384w_us 5.004690
+  768                 16.902         13.477         10.199      45.44     56.98
+RESULT sponge_R5_768w_us 16.902155
+RESULT comp_chain_768w_us 13.477279
+RESULT sponge_R3_768w_us 10.199494
+  1536                34.218         27.062         20.913      44.89     56.76
+RESULT sponge_R5_1536w_us 34.218440
+RESULT comp_chain_1536w_us 27.062279
+RESULT sponge_R3_1536w_us 20.912911
+  3072                69.730         53.475         40.463      44.06     57.45
+RESULT sponge_R5_3072w_us 69.729984
+RESULT comp_chain_3072w_us 53.474836
+RESULT sponge_R3_3072w_us 40.463283
+
+--- Part 3: Cost model (per block) ---
+  Sponge R=5:     1 perm × 5 rounds × 64 cubes × 2 muls = 640 muls/block,  rate = 48 words
+  Comp-chain:     1 perm × 3 rounds × 64 cubes × 2 muls = 384 muls
+                  + DEG6 finalizer: 16 outputs × 5 muls  =  80 muls
+                  TOTAL                                  = 464 muls/block,  rate = 45 words
+  Sponge R=3:     1 perm × 3 rounds × 64 cubes × 2 muls = 384 muls/block,  rate = 48 words (INSECURE)
+
+  Muls per absorbed word:
+    Sponge R=5:   640 / 48 = 13.33 muls/word
+    Comp-chain:   464 / 45 = 10.31 muls/word
+    Sponge R=3:   384 / 48 = 8.00 muls/word (INSECURE baseline)
+
+  Compression-chain saves 22.7% muls per absorbed word vs Sponge R=5
+
+--- Part 4: Merkle compression (64→16, single call) ---
+  WideComp:            0.737 us  (3 core + DEG6, degree=162)
+  Sponge R=5 trunc:    1.047 us  (5 core rounds, degree=243)
+  Speedup: 29.6%

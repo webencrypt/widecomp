@@ -1,0 +1,125 @@
+{
+  "verdict": {
+    "headline_candidate": "WH-3 + DEG6-OFG t=16",
+    "formula": "y_i = x_i + prod_{a in {0,7,19,31,43,55}}(x_{i+a}+c_{i,a})",
+    "targets": {
+      "visible_degree": 162,
+      "latency_us": 0.76,
+      "speedup_pct_min": 25,
+      "output_t": 16
+    },
+    "degrees": {
+      "WH3_DEG5_t8": 135,
+      "WH3_DEG5_t16": 135,
+      "WH3_DEG6_t8": 162,
+      "WH3_DEG6_t16": 162,
+      "WH4_qOFG_t16": 162,
+      "WH5_t16": 243,
+      "WH5_t32": 243
+    },
+    "output_kernel_collision": {
+      "WH3_DEG5_t8": {
+        "scheme": "WH3_DEG5_t8",
+        "trials": 60000,
+        "zero_delta_y_witnesses": 0,
+        "low_delta_y_wt_le2": 0,
+        "best_witness_in_dy_internal": [
+          2,
+          8,
+          999
+        ],
+        "factor_cancel_probes": 0,
+        "pass": true
+      },
+      "WH3_DEG5_t16": {
+        "scheme": "WH3_DEG5_t16",
+        "trials": 60000,
+        "zero_delta_y_witnesses": 0,
+        "low_delta_y_wt_le2": 0,
+        "best_witness_in_dy_internal": [
+          2,
+          16,
+          999
+        ],
+        "factor_cancel_probes": 0,
+        "pass": true
+      },
+      "WH3_DEG6_t8": {
+        "scheme": "WH3_DEG6_t8",
+        "trials": 60000,
+        "zero_delta_y_witnesses": 0,
+        "low_delta_y_wt_le2": 0,
+        "best_witness_in_dy_internal": [
+          4,
+          8,
+          999
+        ],
+        "factor_cancel_probes": 0,
+        "pass": true
+      },
+      "WH3_DEG6_t16": {
+        "scheme": "WH3_DEG6_t16",
+        "trials": 60000,
+        "zero_delta_y_witnesses": 0,
+        "low_delta_y_wt_le2": 0,
+        "best_witness_in_dy_internal": [
+          1,
+          16,
+          999
+        ],
+        "factor_cancel_probes": 0,
+        "pass": true
+      },
+      "WH4_qOFG_t16": {
+        "scheme": "WH4_qOFG_t16",
+        "trials": 60000,
+        "zero_delta_y_witnesses": 0,
+        "low_delta_y_wt_le2": 0,
+        "best_witness_in_dy_internal": [
+          2,
+          16,
+          999
+        ],
+        "factor_cancel_probes": 0,
+        "pass": true
+      }
+    },
+    "wh5_baseline_kernel": {
+      "scheme": "WH5_t16",
+      "trials": 20000,
+      "zero_delta_y_witnesses": 0,
+      "low_delta_y_wt_le2": 0,
+      "best_witness_in_dy_internal": [
+        4,
+        16,
+        999
+      ],
+      "factor_cancel_probes": 0,
+      "pass": true
+    },
+    "t8_vs_t16": {
+      "DEG5": {
+        "t8_zero_dy": 0,
+        "t16_zero_dy": 0,
+        "t8_low_dy": 0,
+        "t16_low_dy": 0,
+        "kernel_larger_at_t16": true
+      },
+      "DEG6": {
+        "t8_zero_dy": 0,
+        "t16_zero_dy": 0,
+        "t8_low_dy": 0,
+        "t16_low_dy": 0,
+        "kernel_larger_at_t16": true
+      }
+    },
+    "deg6_t16_assessment": {
+      "degree": 162,
+      "zs_pass": true,
+      "zero_delta_y_pass": true,
+      "note": "See bench_ofg_matrix.c for latency"
+    },
+    "performance_note": "Run: bench/bench_ofg_matrix.c"
+  },
+  "runtime_sec": 167.3
+}

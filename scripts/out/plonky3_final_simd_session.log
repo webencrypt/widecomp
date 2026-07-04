@@ -1,0 +1,112 @@
+    Finished `bench` profile [optimized] target(s) in 0.21s
+     Running benches/poseidon2.rs (target/release/deps/poseidon2-4d34f175462680e3)
+Gnuplot not found, using plotters backend
+Benchmarking poseidon2::<PackedMontyField31AVX2<BabyBearParameters>, 16>/16
+Benchmarking poseidon2::<PackedMontyField31AVX2<BabyBearParameters>, 16>/16: Warming up for 1.0000 s
+Benchmarking poseidon2::<PackedMontyField31AVX2<BabyBearParameters>, 16>/16: Collecting 30 samples in estimated 3.0003 s (3.3M iterations)
+Benchmarking poseidon2::<PackedMontyField31AVX2<BabyBearParameters>, 16>/16: Analyzing
+poseidon2::<PackedMontyField31AVX2<BabyBearParameters>, 16>/16
+                        time:   [916.21 ns 931.18 ns 948.52 ns]
+                        change: [−3.6892% −0.4597% +2.6291%] (p = 0.79 > 0.05)
+                        No change in performance detected.
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+
+Benchmarking poseidon2::<PackedMontyField31AVX2<BabyBearParameters>, 24>/24
+Benchmarking poseidon2::<PackedMontyField31AVX2<BabyBearParameters>, 24>/24: Warming up for 1.0000 s
+Benchmarking poseidon2::<PackedMontyField31AVX2<BabyBearParameters>, 24>/24: Collecting 30 samples in estimated 3.0000 s (2.0M iterations)
+Benchmarking poseidon2::<PackedMontyField31AVX2<BabyBearParameters>, 24>/24: Analyzing
+poseidon2::<PackedMontyField31AVX2<BabyBearParameters>, 24>/24
+                        time:   [1.4573 µs 1.4704 µs 1.4842 µs]
+                        change: [−4.7518% −2.0554% +1.2302%] (p = 0.20 > 0.05)
+                        No change in performance detected.
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high severe
+
+Benchmarking poseidon2::<PackedMontyField31AVX2<KoalaBearParameters>, 16>/16
+Benchmarking poseidon2::<PackedMontyField31AVX2<KoalaBearParameters>, 16>/16: Warming up for 1.0000 s
+Benchmarking poseidon2::<PackedMontyField31AVX2<KoalaBearParameters>, 16>/16: Collecting 30 samples in estimated 3.0003 s (4.3M iterations)
+Benchmarking poseidon2::<PackedMontyField31AVX2<KoalaBearParameters>, 16>/16: Analyzing
+poseidon2::<PackedMontyField31AVX2<KoalaBearParameters>, 16>/16
+                        time:   [700.12 ns 710.83 ns 722.75 ns]
+                        change: [−2.8406% +0.0272% +2.8649%] (p = 0.98 > 0.05)
+                        No change in performance detected.
+
+Benchmarking poseidon2::<PackedMontyField31AVX2<KoalaBearParameters>, 24>/24
+Benchmarking poseidon2::<PackedMontyField31AVX2<KoalaBearParameters>, 24>/24: Warming up for 1.0000 s
+Benchmarking poseidon2::<PackedMontyField31AVX2<KoalaBearParameters>, 24>/24: Collecting 30 samples in estimated 3.0004 s (2.8M iterations)
+Benchmarking poseidon2::<PackedMontyField31AVX2<KoalaBearParameters>, 24>/24: Analyzing
+poseidon2::<PackedMontyField31AVX2<KoalaBearParameters>, 24>/24
+                        time:   [1.0781 µs 1.0930 µs 1.1080 µs]
+                        change: [−10.013% −5.4556% −1.7403%] (p = 0.01 < 0.05)
+                        Performance has improved.
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+
+Benchmarking poseidon2::<PackedMersenne31AVX2, 16>/16
+Benchmarking poseidon2::<PackedMersenne31AVX2, 16>/16: Warming up for 1.0000 s
+Benchmarking poseidon2::<PackedMersenne31AVX2, 16>/16: Collecting 30 samples in estimated 3.0002 s (4.6M iterations)
+Benchmarking poseidon2::<PackedMersenne31AVX2, 16>/16: Analyzing
+poseidon2::<PackedMersenne31AVX2, 16>/16
+                        time:   [633.43 ns 640.32 ns 648.41 ns]
+                        change: [−5.8373% −3.0445% −0.3717%] (p = 0.04 < 0.05)
+                        Change within noise threshold.
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high severe
+
+Benchmarking poseidon2::<PackedMersenne31AVX2, 24>/24
+Benchmarking poseidon2::<PackedMersenne31AVX2, 24>/24: Warming up for 1.0000 s
+Benchmarking poseidon2::<PackedMersenne31AVX2, 24>/24: Collecting 30 samples in estimated 3.0001 s (2.7M iterations)
+Benchmarking poseidon2::<PackedMersenne31AVX2, 24>/24: Analyzing
+poseidon2::<PackedMersenne31AVX2, 24>/24
+                        time:   [1.0862 µs 1.1002 µs 1.1172 µs]
+                        change: [−5.1141% −2.9486% −0.7443%] (p = 0.01 < 0.05)
+                        Change within noise threshold.
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 8>/8
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 8>/8: Warming up for 1.0000 s
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 8>/8: Collecting 30 samples in estimated 3.0001 s (1.8M iterations)
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 8>/8: Analyzing
+poseidon2::<PackedGoldilocksAVX2, 8>/8
+                        time:   [1.6602 µs 1.6806 µs 1.7045 µs]
+                        change: [−5.6962% −3.4361% −0.7742%] (p = 0.01 < 0.05)
+                        Change within noise threshold.
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) high mild
+  1 (3.33%) high severe
+
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 12>/12
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 12>/12: Warming up for 1.0000 s
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 12>/12: Collecting 30 samples in estimated 3.0011 s (1.2M iterations)
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 12>/12: Analyzing
+poseidon2::<PackedGoldilocksAVX2, 12>/12
+                        time:   [2.3998 µs 2.4255 µs 2.4539 µs]
+                        change: [−4.7646% −1.2251% +1.7858%] (p = 0.51 > 0.05)
+                        No change in performance detected.
+Found 2 outliers among 30 measurements (6.67%)
+  2 (6.67%) high mild
+
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 16>/16
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 16>/16: Warming up for 1.0000 s
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 16>/16: Collecting 30 samples in estimated 3.0013 s (917k iterations)
+Benchmarking poseidon2::<PackedGoldilocksAVX2, 16>/16: Analyzing
+poseidon2::<PackedGoldilocksAVX2, 16>/16
+                        time:   [3.2298 µs 3.2627 µs 3.2993 µs]
+                        change: [−6.9640% −4.6318% −2.4199%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 1 outliers among 30 measurements (3.33%)
+  1 (3.33%) high mild
+
+Benchmarking poseidon2::<Bn254, 3>/3
+Benchmarking poseidon2::<Bn254, 3>/3: Warming up for 1.0000 s
+Benchmarking poseidon2::<Bn254, 3>/3: Collecting 30 samples in estimated 3.0019 s (644k iterations)
+Benchmarking poseidon2::<Bn254, 3>/3: Analyzing
+poseidon2::<Bn254, 3>/3 time:   [4.7044 µs 4.7607 µs 4.8273 µs]
+                        change: [−4.9271% −3.1051% −1.2528%] (p = 0.00 < 0.05)
+                        Performance has improved.
+Found 2 outliers among 30 measurements (6.67%)
+  1 (3.33%) high mild
+  1 (3.33%) high severe
+

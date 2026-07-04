@@ -1,0 +1,31 @@
+{
+  "design": "WH-3 + DEG5-OFG (5-term product output-only finalizer)",
+  "formula": "y_i = x_i + prod_{j=0}^{4}(x_{(i+a_j) mod N} + c_{i,j})",
+  "degree": {"core_R3": 27, "visible": 135, "zs_pass": true, "margin": "thin (135 vs 128)"},
+  "scalar_bench_us": {
+    "WH_R3": 0.592,
+    "WH_R4": 0.789,
+    "WH_R5": 0.968,
+    "WH3_DEG5_t8": 0.648,
+    "WH3_DEG5_t16": 0.721,
+    "WH3_DEG5_t32": 0.850,
+    "deg5_ofg_only_t16": 0.092
+  },
+  "speedup_vs_R5_pct": {
+    "t8": 33.2,
+    "t16": 30.4,
+    "t32": 20.7,
+    "merkle_t16": 31.7
+  },
+  "vs_WH4_quadratic_OFG": {
+    "WH4_OFG_speedup_pct": "15-20",
+    "WH3_DEG5_speedup_pct_t16": 30.4,
+    "recommendation": "WH-3+DEG5 for max perf when t<=16; WH-4+OFG if more diffusion margin needed"
+  },
+  "risks": [
+    "R=3 diffusion margin vs R=4/R=5",
+    "degree 135 only 7 above lambda=128",
+    "fixed-length hash only — not sponge permutation"
+  ],
+  "artifacts": ["bench/bench_deg5_ofg.c", "scripts/deg5_ofg_experiment.py"]
+}

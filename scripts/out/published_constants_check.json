@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "p": 2130706433,
+  "n": 64,
+  "t": 16,
+  "R": 3,
+  "tap_set_A": [
+    0,
+    7,
+    19,
+    31,
+    43,
+    55
+  ],
+  "RC_0_first4": [
+    1408624204,
+    782575056,
+    671004339,
+    1775475130
+  ],
+  "c_0_row": [
+    1003946735,
+    674821723,
+    1090207001,
+    1400368365,
+    1455210989,
+    1341876220
+  ],
+  "note": "IV/domain tag affects WideHash mode only; not used in WideComp primitive certificates."
+}
